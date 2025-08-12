@@ -1,0 +1,7 @@
+ENTITADE PACIENTE / DIMENSÃO PACIENTE,,
+Atributo,Descrição,Tipo
+id_paciente,Identificador único para cada paciente,int
+paciente_nome,nome completo do paciente,str
+paciente_data_nascimento,data de nascimento,date
+paciente_cpf,CPF do paciente,str
+paciente_endereco,Endereço do paciente,str

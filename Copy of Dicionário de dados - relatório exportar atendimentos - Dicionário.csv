@@ -1,0 +1,50 @@
+Atributo,Descrição,Tipo,Option Set,Exemplo,Preenchimento obrigatório?,Dúvidas
+prontuario_id,chave única que identifica o atendimento,int,,4476290,FALSE,
+prontuario_unico,chave única que identifica o paciente,int,,1857695,FALSE,
+paciente_sexo,sexo biológico do paciente,string,"M, F",M,FALSE,
+paciente_telefone,telefone do paciente,string,,86995423654 - 86988734401,FALSE,
+paciente_endereco_complemento,complemento do endereço do paciente,string,,PARQUE ALVORADA,FALSE,
+paciente_data_nascimento,data de nascimento do paciente,date,,16/05/1964,FALSE,
+paciente_documento,CPF do paciente. Apenas números,string,,07612731584,FALSE,qual documento? RG? CPF? Existem vários valores incompletos. Provavemllente CPF.
+paciente_cartao_sus,Número do cartão SUS do paciente,string,,898004055643413,FALSE,
+paciente_uf,estado onde reside o paciente,string,UF em formato de Sigla (ex. SP),PI,FALSE,
+paciente_municipio,município onde reside o paciente,string,,TERESINA,FALSE,
+paciente_bairro,bairro onde reside o paciente,string,,PARQUE ALVORADA,FALSE,
+paciente_numero_lote,lote onde reside o paciente,string,,130,FALSE,
+paciente_endereco,logradouro do paciente,string,,"RUA PEDRO BRITO,",FALSE,
+paciente_cep,CEP do paciente,string,Formato XXXXX-XXX,6000     ,FALSE,
+paciente_mae,nome completo da mãe do paciente,string,,MARIA DAS DORES SOARES SOUSA,FALSE,
+paciente_responsavel,nome do responsável pelo paciente,string,,   ,FALSE,campo opcional? muitas entradas fazem parecer com que é obrigatório. Deve ser obrigatório apenas para menores de idade.
+paciente_cor_raca,raça declarada pelo paciente,string,,PRETA,FALSE,
+estabelecimento,nome da unidade de saúde,string,,UNIDADE DE PRONTO ATENDIMENTO DR ANTONIO DIB TAJRA - UPA SATELITE,FALSE,
+queixa_principal,queixa do paciente,string,fluxogramas do Manchester?,ACIDENTE POR INSTRUMENTO PERFUROCORTANTE,FALSE,
+classificacao_paciente_id,Código do tipo de classificação de risco,int,,7733173,FALSE,
+data_chegada,data e hora da abertua de ficha pela recepção??,datetime?,,01/06/2025 00:13,FALSE,recepção? Preenchimento da triagem?
+complemento_dados_clinicos,texto livre para complementar triagem,string,,"PACIENTE DAR ENTRADA NA UNIDADE RELATANDO CORTE NO DEDO INDICADOR COM FACA DE SERRA, REALIZO SUTURA.",FALSE,
+cid,Código CID-10,string,,S61 FERIMENTO DO PUNHO E DA MAO,FALSE,
+exames_fisicos,texto livre para descrição de exame físico,text,,,FALSE,
+hipotese_diagnostica,texto livre para descrição de hipótese diagnóstica,text,,,FALSE,maoiria é de valores nulos (10 preenchimentos) 
+queixa_principal_dados_clinicos,texto livre que descreve queixa do paciente,text,,,FALSE,
+antecedentes_dados_clinicos,texto livre sobre antecedentes pessoais do paciente,text,,,FALSE,
+data_fila,horário em que foi colocado na fila de atendimento para ser chamado no consultório? baseado no encerramento da triagem? ,datetime,,01/06/2025 00:13,FALSE,
+setor,especialidade a qual o paciente é encaminhado após a classificação de risco,string,"consultório clínico, sala de sutura, sala de procedimento, sala de estabilização, covid-19, sala de medicação, ortopedia, serviço social ",,FALSE,
+verde,resultado classificação de rsico,booleano,,X,FALSE,
+amarelo,resultado classificação de rsico,booleano,,,FALSE,
+laranja,resultado classificação de rsico,booleano,,,FALSE,
+vermelho,resultado classificação de rsico,booleano,,,FALSE,
+azul,resultado classificação de rsico,booleano,,,FALSE,
+classificacao_nome,resultado classificação de rsico,string,"urgente, pouco urgente, muito urgente, emergencia",POUCO URGENTE,FALSE,
+encerramento,desfecho após primeiro atendimento,string,"Conversão (Admissão/Regulação/Transferência), Encaminhamento para outro setor, Observação (em atendimento/aguardando exame), Alta (orientação/receita/melhorado), Evasão, Óbito",ALTA (ORIENTACAO/RECEITA/MELHORADO),FALSE,estes desfechos não são iguais e o atendimenot aparentemente é encerrado após esse setor
+encerramento_id,Código do tipo de encerramento (desfecho),int,,82,FALSE,
+profissional_atendimento,Nome do profissional que realizou o atendimento,string,,MARIANA DA ROCHA BEZERRA                                    ,FALSE,
+profissional_cpf,CPF do profissional,string,,00061903329,FALSE,
+profissional_conselho_uf,UF do conselho profissional,UF do conselho,,PI,FALSE,
+paciente_idade_ano,Idade do paciente em anos (na data do atendimento),int,,61,FALSE,perde pacientes menores que um ano
+data_altera,Data da última alteração do registro,datetime,,2025-06-01 01:15:31,FALSE,a que registro se refere? Abertura de ficha? Atendimento?
+data_cadastro,Data de cadastro do registro no sistema,datetime,,01/06/2025,FALSE,
+resultados_exames,Resultados de exames complementares,?,,,FALSE,"nenhum é preenchido, todos nulos"
+profissional_sigla_conselho,Sigla do conselho profissional,string,"CRM, COREN, CRO",CRM,FALSE,
+profissional_codigo_conselho,Número de registro no conselho,int,,71,FALSE,
+codigo_conselho,Código interno do conselho,int,,9409,FALSE,
+data_atendimento,Data e hora do atendimento,datetime,,01/06/2025,FALSE,a partir do final do atendimento?
+rnum,Número sequencial das linhas do relatório exportado,int,,1,FALSE,
